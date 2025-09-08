@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investimento</title>
+
+    <script>
+        function calcularinvestimentos(){
+            let valorInicial = parseFloat(prompt("Digite o valor inicial do investimento:"));
+            let taxaJuros = parseFloat(prompt("Digite a taxa de juros anual:"));
+            let tempo = parseInt(prompt("Digite o tempo de aplicação (em anos):"));
+
+            if (isNaN(valorInicial) || isNaN(taxaJuros) || isNaN(tempo)|| valorInicial <= 0 || taxaJuros <=0 || tempo<=0){
+                alert("Por favor, insira valores válidos");
+            } 
+            let valorFinal = valorInicial * Math.pow(1 + (taxaJuros / 100), tempo);
+
+            alert(`O valor final do investimento após ${tempo} anos será: R$ ${valorFinal.toFixed(2)}`);
+        }
+        calcularinvestimentos();
+    </script>
+</head>
+<body>
+    
+</body>
+</html>

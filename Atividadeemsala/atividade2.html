@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criando as funções - Versões diferentes</title>
+    <script>
+        //ES5
+        function somaV1 (a,b){
+            return ("soma"+ (a+b));
+        }
+        //ou
+        var somaV2 = function (a,b){
+            return ("soma" +(a,b));
+        }
+        //ES6
+        const somaV3=(a,b)=>{
+            return ("soma"+(a,b));
+        }
+    </script>
+</head>
+<body>
+    <h2>Exemplo de funções </h2>
+    <script>
+        document.write(somaV1(5,5)+"<br>");
+        document.write(somaV2(10,20)+"<br>");
+        document.write(somaV3(130,230)+"<br>");
+    </script>
+</body>
+</html>

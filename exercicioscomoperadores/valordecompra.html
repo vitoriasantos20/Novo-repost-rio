@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valor de compras</title>
+</head>
+<body>
+    <h2>Compras</h2>
+<script>
+    let quantidade = parseInt (prompt("Digite a quantidade de produtos"));
+    let preco = parseFloat(prompt("Digite o preço do produto (R$)"));
+    let desconto = parseFloat(prompt("Digite o desconto (%):"));
+    
+    let valorSemDesconto = preco * quantidade; 
+    let precodesconto = (valorSemDesconto * desconto)/100;
+    let total = valorSemDesconto - precodesconto;
+    document.write("O valor total é de:" + total);
+</script>
+    
+
+</body>
+</html>

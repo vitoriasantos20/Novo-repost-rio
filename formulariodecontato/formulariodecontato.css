@@ -1,0 +1,87 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(41, 37, 37);
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    background-image: linear-gradient(white, cyan) ;
+}
+form{
+    background-color: white;
+    padding: 45px 55px;
+    border-radius: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+h1{
+    font-size: 24px;
+
+}
+
+button{
+    padding: 10px;
+    align-self: center;
+    width: 150px;
+    border-radius: 30px;
+    background-image: linear-gradient(blue,cyan);
+    border: solid 1px blue;
+    border-right-width: 4px;
+    border-bottom-width: 4px;
+    font-size: 15px;
+    color: black;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+input{
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: none;
+    background-color: antiquewhite;
+}
+
+.barra-horizontal{
+    background-color: blue;
+    height: 7px;
+    width: 200px;
+}
+
+.campo-input{
+    display: flex;
+    flex-direction: column;
+}
+
+.politica{
+ display: flex;
+ gap: 5px;
+ flex-direction: row;
+ background-color: antiquewhite;
+ border: 5px;
+}
+
+.entrada{
+    background-color:rgb(217, 239, 240);
+    border: 3px;
+
+}
+
+.titulo{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+}
+
+.conheca{
+    text-align: center;
+}

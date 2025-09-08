@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>// Solicita o salário do empregado
+    let salario = parseFloat(prompt("Digite o salário do empregado:"));
+    
+    // Verifica se o salário é menor que 2500
+    if (salario < 2500) {
+        // Calcula o novo salário com aumento de 25%
+        let aumento = salario * 0.25;
+        let salarioNovo = salario + aumento;
+    
+        // Exibe o salário anterior e o novo salário
+        alert("Salário anterior: R$ " + salario.toFixed(2) + "\n" +
+              "Novo salário com aumento: R$ " + salarioNovo.toFixed(2));
+    } else {
+        // Exibe uma mensagem informando que não há aumento
+        alert("O salário é igual ou superior a R$ 2500,00. Nenhum aumento será aplicado.");
+    }
+    </script>
+<body>
+    
+</body>
+</html>

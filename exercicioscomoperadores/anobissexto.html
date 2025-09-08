@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ano Bissexto</title>
+</head>
+<body>
+
+    <p id="resultado"></p>
+
+    <script>
+        function anobissexto(){
+            const ano = parseInt(prompt("Digite o ano"));
+
+            if(isNaN(ano)){
+                alert("Por favor, insira um ano válido.");
+                return;
+            }
+            if ((ano % 4 === 0 && ano % 100 !== 0)||(ano % 400 === 0)){
+
+            alert(`O ano ${ano} é bissexto`);
+
+            }else{
+                alert(`O ano ${ano} não é bissexto`);
+            }
+        }
+        anobissexto();
+    </script>
+    
+</body>
+</html>

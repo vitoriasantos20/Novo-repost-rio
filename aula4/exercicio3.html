@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maior ou igual</title>
+</head>
+<h2>Maior ou igual</h2>
+
+<label for="numero1">Digite um numero inteiro:</label>
+<input type="number" id="numero1"> <br><br>
+
+<label for="numero2">Agora digite o segundo numero:</label>
+<input type="number" id="numero2"> <br><br>
+
+<button onclick="VerificarIgualouMaior()">Verificar</button> <br> <br>
+
+<label for="resultado">Resultado:</label><br> 
+<textarea id="resultado" rows="2" cols="20" readonly></textarea>
+<script>
+    function VerificarIgualouMaior(){
+        var numero1 = parseInt(document.getElementById('numero1').value);
+        var numero2 = parseInt (document.getElementById('numero2').value);
+
+        if (numero1 > numero2){
+            resultado = "O primeiro número" + numero1 + "é maior que o segundo número" +numero2+ ".";
+        } else if (numero1 < numero2){
+            resultado = "O segundo número" + numero2 + "é maior que o primeiro número" +numero1+ ".";
+        } else{
+            resultado = "Os números são iguais";
+        }
+
+        document.getElementById('resultado').value = resultado;
+    }
+</script>
+<body>
+    
+</body>
+</html>

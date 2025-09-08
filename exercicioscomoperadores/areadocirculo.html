@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="pt-br">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Area do circulo</title>
+</head>
+<body>
+    <h2>Calculando a area de um circulo</h2>
+
+    <label for="raio">Digite o raio do circulo:</label>
+    <input type="number" id="raio" step="any"><br><br>
+
+    <button onclick="calculoarea()">Calcular Área</button>
+
+    <p id="resultado"></p>
+
+    <script>
+        function calculoarea(){
+            const raio = parseFloat(document.getElementById('raio').value);
+
+            if (isNaN(raio) || raio <= 0){
+                document.getElementById('resultado').textContent = 'Por favor, insira um valor válido para o raio';
+                return;
+            }
+
+            const area = Math.PI*Math.pow(raio,2);
+
+            document.getElementById('resultado').textContent = `A área do circulo com o raio ${raio} é: ${area.toFixed(2)}`;
+        }
+
+
+
+    </script>
+
+
+</body>
+</html>
